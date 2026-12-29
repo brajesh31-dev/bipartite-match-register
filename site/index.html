@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bipartite Match Register — exact small graph matching</title>
+<meta name="description" content="Explore maximum matching on a bounded symbolic four-by-four bipartite graph.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/bipartite-match-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to graph bench</a>
+<header><span>BIPARTITE / MATCH REGISTER</span><span>GRAPH STUDIES · PLATE 04</span></header>
+<main><section class="intro"><div><p class="label">TWO ROWS OF SYMBOLS / DISJOINT CONNECTIONS</p>
+<h1>Draw the graph.<br>Find the pairs.</h1><p>Join any of four left symbols to any of four right symbols.
+Find the largest set of edges that share no endpoints. Compare a draft graph to the applied graph
+and read its exact matching witness. These are abstract graph symbols, not people or resources.</p></div>
+<img src="./art/register.svg" alt="Original paired graph connection illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / MAXIMUM MATCHING</p>
+<div class="plots"><figure><figcaption>Applied graph</figcaption>
+<svg id="graph" viewBox="0 0 240 200" role="img" aria-label="Applied bipartite graph"></svg></figure>
+<figure><figcaption>Draft graph</figcaption>
+<svg id="draft-graph" viewBox="0 0 240 200" role="img" aria-label="Draft bipartite graph"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / EXACT MATCH WITNESS</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable graph witness">
+<table><caption>Selected edges and unmatched vertex symbols</caption>
+<thead><tr><th scope="col">Set</th><th scope="col">Symbols</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Thin lines are present edges, thick colored lines the selected maximum matching.
+The same left and right vertex positions are used in both diagrams. The witness may not be unique:
+the model selects a deterministic maximum matching.</p></section>
+<aside><p class="label">EDGE CONTROL / DRAFT</p><p>Check a box to add an edge, or uncheck to remove it.</p>
+<div class="edge-wrap" tabindex="0" role="region" aria-label="Scrollable edge controls">
+<table class="edge-table"><caption>Draft edge matrix</caption>
+<thead><tr><th scope="col">Left</th><th scope="col">R1</th><th scope="col">R2</th>
+<th scope="col">R3</th><th scope="col">R4</th></tr></thead><tbody id="edges"></tbody></table></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study graphs</h2><div id="presets" class="presets"></div>
+<p>Native checkboxes work with touch and Space. Apply a distinct graph, Undo or Reset.
+All sixteen possible edges are independently editable; the solver is deliberately tiny.</p></aside></div>
+<section class="notes"><h2>Read the matching</h2><p>Reference: <a href="https://math.mit.edu/~goemans/18453S17/matching-notes.pdf">MIT mathematics notes on bipartite matching</a>.
+A matching contains only present edges and each vertex appears at most once.
+A maximum matching has the greatest number of edges among all valid matchings.
+This register is abstract graph education only.</p></section></main>
+<footer>Independent graph education · eight symbolic vertices · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
