@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<title>Original paired symbolic graph</title><rect width="180" height="120" rx="3" fill="#272c3f"/>
+<g stroke="#a29c92"><path d="M25 20L155 20M25 20L155 45M25 45L155 20M25 70L155 70M25 95L155 95"/></g>
+<g stroke="#b9a9e0" stroke-width="4"><path d="M25 20L155 45M25 45L155 20M25 70L155 70M25 95L155 95"/></g>
+<g fill="#f7f3ea"><circle cx="25" cy="20" r="6"/><circle cx="25" cy="45" r="6"/>
+<circle cx="25" cy="70" r="6"/><circle cx="25" cy="95" r="6"/>
+<circle cx="155" cy="20" r="6"/><circle cx="155" cy="45" r="6"/>
+<circle cx="155" cy="70" r="6"/><circle cx="155" cy="95" r="6"/></g>
+<text x="8" y="114" font-size="8" font-family="monospace" fill="#f7f3ea">DISJOINT / PAIRS</text></svg>
